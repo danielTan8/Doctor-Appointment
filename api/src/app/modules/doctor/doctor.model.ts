@@ -47,4 +47,4 @@ const DoctorSchema = new Schema<IDoctor, IDoctorModel>({
         virtuals: true,
     }
 });
-export const DoctorModel = model<IDoctor, IDoctorModel>('doctor', DoctorSchema);
+export const DoctorModel = model<IDoctor, IDoctorModel>('Doctor', DoctorSchema);
